@@ -15,3 +15,16 @@ http://www.vision.caltech.edu/bouguetj/calib_doc/
 
 Simple and nice interactive FoV and Focal Length viewer:
 http://ai.stanford.edu/~saumitro/projektiv/
+
+# Camera calibration for 3 or more cameras
+Original web
+http://cmp.felk.cvut.cz/~svoboda/SelfCal/index.html
+
+Repository
+https://github.com/strawlab/MultiCamSelfCal/blob/master/README.rst
+
+Paper:
+http://cmp.felk.cvut.cz/ftp/articles/svoboda/Svoboda-Presence2005.pdf
+
+Main author:
+http://cmp.felk.cvut.cz/~svoboda/
